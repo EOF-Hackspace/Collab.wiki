@@ -12,7 +12,7 @@ Makespace currently has two communal printers:
 
 In order to recover our operating costs we ask that you pay **5p** per printed page.  If you would like to print, please follow the steps below:
 
-1. Setup the printers on your PC following [this guide](./Printer-Setup-Guide).
+1. Setup the printers on your PC following [this guide](https://github.com/EOF-Hackspace/Collab/wiki/Printer-Setup-Guide).
 2. Print your pages
 3. Log your **Name**, **number of pages**, and (if this is your first time printing) your **email address** on the log sheet.
 
