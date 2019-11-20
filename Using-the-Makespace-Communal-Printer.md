@@ -18,4 +18,4 @@ In order to recover our operating costs we ask that you pay **5p** per printed p
 
 EOF will periodically tally up the log and contact everyone about the amounts owed.
 
-We are currently running this as a trial and may need to revise the per-page cost.
+***NOTE:*** We are currently running this as a trial and may need to revise the per-page cost.
