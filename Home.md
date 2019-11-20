@@ -1,1 +1,1 @@
-Welcome to the Collab wiki!
+## Go To [Using the Makespace Communal Printers](https://github.com/EOF-Hackspace/Collab/wiki/Using-the-Makespace-Communal-Printer)
