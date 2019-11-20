@@ -1,3 +1,10 @@
+**Table of Contents:**
+
+* [Printer Names](https://github.com/EOF-Hackspace/Collab/wiki/Printer-Setup-Guide/#printer-names)
+* [Windows 10 Setup](https://github.com/EOF-Hackspace/Collab/wiki/Printer-Setup-Guide/#windows-10-setup)
+* [MacOS Setup](https://github.com/EOF-Hackspace/Collab/wiki/Printer-Setup-Guide/#macos-setup)
+
+
 # Printer Names
 When connected to the `Makespace Oxford Public` WiFi access point the communal printers will be discoverable as
 * `HP Envy 4520 series @ makespace-printers`, and
