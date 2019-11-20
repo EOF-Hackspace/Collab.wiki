@@ -2,7 +2,7 @@
 
 Makespace currently has two communal printers:
 
-1. An **HP Envy 4520 Series** courtesy of the **Hotdeskers**
+1. An **HP Envy 4527** courtesy of the **Hotdeskers**
 > <img src="https://raw.githubusercontent.com/EOF-Hackspace/Collab/master/wiki/images/hpEnvy4520.jpg" title="HP Envy 4520" width="100" />
 
 2. An **HP LaserJet 4000 TN** (currently out-of-order) courtesy of **EOF Hackspace**
