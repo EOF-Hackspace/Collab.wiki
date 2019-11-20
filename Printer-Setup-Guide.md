@@ -50,7 +50,9 @@ The latest version of Windows 10 seems to have trouble installing this printer o
 	Manufacturer: `HP`<br/>
 	Printer: `HP ENVY 4500 Series Class Driver`
 
+5. That's it.  You should now be able to print.
 
+	If you're still having trouble printing email printers@eof.org.uk and we'll try to help you out.
 
 
 # MacOS Setup
